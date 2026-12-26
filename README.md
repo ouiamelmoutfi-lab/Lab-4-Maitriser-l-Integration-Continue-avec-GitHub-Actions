@@ -30,3 +30,17 @@ npm test
 ## Lien du run CI
 
 - Run GitHub Actions : https://github.com/ouiamelmoutfi-lab/Lab-4-Maitriser-l-Integration-Continue-avec-GitHub-Actions/actions/runs/51985506261
+
+## Captures GitHub réelles
+
+**Figure 05 — Page principale du dépôt GitHub.** Dépôt `Lab-4-Maitriser-l-Integration-Continue-avec-GitHub-Actions` avec `.github/workflows/ci.yml` et le code source.
+
+![Dépôt GitHub Lab 4](captures/05-github-repo.png)
+
+**Figure 06 — Onglet GitHub Actions.** Liste des exécutions `CI Pipeline` au vert.
+
+![Onglet Actions Lab 4](captures/07-github-actions.png)
+
+**Figure 07 — Exécution réussie du pipeline CI (`run 51985506261`).**
+
+![Run succès Lab 4](captures/06-github-run-success.png)
